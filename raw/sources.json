@@ -1,0 +1,49 @@
+{
+  "corpus_name": "FX Volatility & Derivatives Usage Research Corpus",
+  "purpose": "김소연의 석사 논문 'Effect of Exchange Rate Volatility on Derivatives Usage' 선행연구 wiki-LLM lab",
+  "domain": "International Finance / Corporate Risk Management",
+  "sources": [
+    {
+      "id": "smith_stulz_1985",
+      "path": "raw/smith_stulz_1985.md",
+      "role": "이론적 기초 (value-maximization hedging theory)",
+      "priority": 1
+    },
+    {
+      "id": "froot_scharfstein_stein_1993",
+      "path": "raw/froot_scharfstein_stein_1993.md",
+      "role": "이론적 기초 (underinvestment / coordination)",
+      "priority": 1
+    },
+    {
+      "id": "geczy_minton_schrand_1997",
+      "path": "raw/geczy_minton_schrand_1997.md",
+      "role": "실증 baseline (probit framework)",
+      "priority": 2
+    },
+    {
+      "id": "allayannis_ofek_2001",
+      "path": "raw/allayannis_ofek_2001.md",
+      "role": "실증 핵심 (exposure-hedge relationship)",
+      "priority": 2
+    },
+    {
+      "id": "adam_2002",
+      "path": "raw/adam_2002.md",
+      "role": "방법론 (Tobit for hedging intensity)",
+      "priority": 2
+    },
+    {
+      "id": "bartram_brown_fehle_2009",
+      "path": "raw/bartram_brown_fehle_2009.md",
+      "role": "국제 비교 실증 + 환변동성 국가효과",
+      "priority": 1
+    },
+    {
+      "id": "kim_park_2015_korean_firms",
+      "path": "raw/kim_park_2015_korean_firms.md",
+      "role": "국내 선행연구",
+      "priority": 1
+    }
+  ]
+}

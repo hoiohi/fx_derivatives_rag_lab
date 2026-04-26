@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "description": "wiki-LLM에서 추적할 concept/entity page 명세. 새 source ingest 시 LLM은 이 스키마에 해당하는 page를 자동 생성/갱신한다.",
+  "concepts": [
+    {
+      "slug": "hedging-theory",
+      "title": "Value-Maximization Hedging Theory",
+      "description": "헷지가 기업가치를 증가시키는 3가지 메커니즘 (tax, distress, agency)",
+      "page_type": "concept"
+    },
+    {
+      "slug": "underinvestment-hypothesis",
+      "title": "Underinvestment Hypothesis (FSS 1993)",
+      "description": "외부자금조달 비용 고려 시 헷지가 투자-현금흐름 동기화를 통해 가치증가",
+      "page_type": "concept"
+    },
+    {
+      "slug": "fx-derivatives-types",
+      "title": "FX Derivatives Types",
+      "description": "FX forward, FX swap, FX option, CRS 등 통화파생상품 유형과 용도",
+      "page_type": "concept"
+    },
+    {
+      "slug": "fx-exposure",
+      "title": "Foreign Exchange Exposure",
+      "description": "transaction / translation / economic exposure 구분과 측정",
+      "page_type": "concept"
+    },
+    {
+      "slug": "probit-tobit-methodology",
+      "title": "Probit vs Tobit in Hedging Studies",
+      "description": "헷지 사용여부(probit)와 사용강도(tobit) 추정의 선택 기준",
+      "page_type": "concept"
+    },
+    {
+      "slug": "tax-convexity",
+      "title": "Tax Convexity and Hedging",
+      "description": "유효세율 스케줄의 볼록성과 Jensen 부등식에 의한 기대세 감소",
+      "page_type": "concept"
+    },
+    {
+      "slug": "financial-distress-cost",
+      "title": "Financial Distress Cost",
+      "description": "파산 직간접 비용과 레버리지-헷지 관계",
+      "page_type": "concept"
+    },
+    {
+      "slug": "korean-derivatives-market",
+      "title": "Korean Firms' Derivatives Market",
+      "description": "한국 비금융기업 파생상품 사용 현황, 재벌효과, 2008년 KIKO 사태",
+      "page_type": "concept"
+    }
+  ],
+  "entities": [
+    {
+      "slug": "smith-cw",
+      "title": "Clifford W. Smith Jr.",
+      "page_type": "author"
+    },
+    {
+      "slug": "stulz-rm",
+      "title": "René M. Stulz",
+      "page_type": "author"
+    },
+    {
+      "slug": "froot-ka",
+      "title": "Kenneth A. Froot",
+      "page_type": "author"
+    },
+    {
+      "slug": "dart-api",
+      "title": "DART (전자공시시스템) API",
+      "page_type": "data_source"
+    },
+    {
+      "slug": "ecos-api",
+      "title": "ECOS (한국은행 경제통계시스템) API",
+      "page_type": "data_source"
+    }
+  ],
+  "research_design_pages": [
+    {
+      "slug": "hypothesis-development",
+      "title": "본 연구의 가설 개발",
+      "description": "환변동성 t-1이 파생사용 t에 미치는 영향에 대한 가설 3개",
+      "page_type": "research_note"
+    },
+    {
+      "slug": "methodology-design",
+      "title": "본 연구의 추정 모형",
+      "description": "Tobit with t-1 lagged volatility, industry FE, controls",
+      "page_type": "research_note"
+    },
+    {
+      "slug": "literature-gap",
+      "title": "선행연구와의 차별성 (literature gap)",
+      "description": "기존 연구 대비 본 연구의 기여",
+      "page_type": "research_note"
+    }
+  ]
+}
